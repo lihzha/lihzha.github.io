@@ -4,6 +4,7 @@ title:  "An Ultra-Short-Term and Short-Term Wind Power Forecasting Approach Base
 href: https://ieeexplore.ieee.org/abstract/document/10082352
 date:   2022-09-01 22:21:59 +00:00
 image: /images/timesery.png
+diagram: true
 categories: research
 author: "Lihan Zha"
 authors: "<strong>Lihan Zha</strong>, <a href=\"https://www.depe.tsinghua.edu.cn/depeen/info/1297/1100.htm\">Dongxiang Jiang</a>"

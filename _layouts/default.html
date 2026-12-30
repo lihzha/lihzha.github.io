@@ -21,69 +21,41 @@
 
   <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css?v={{ site.time | date: '%s' }}" />
   <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
-  <link rel="shortcut icon" type="image/x-icon" href="tn/icons/favicon.ico">
+  <link rel="shortcut icon" type="image/x-icon" href="/tn/icons/favicon.ico">
 </head>
 
 <body>
-  <main class="page-shell">
-    <section class="hero-card">
-      <div class="hero-media">
-        <img class="profile-photo" alt="Profile photo of Lihan Zha" src="tn/images/self_photo_4.jpeg">
-      </div>
-      <div class="hero-copy">
-        <p class="eyebrow">Robotics • Machine Learning • Generalist Robots</p>
-        <h1 class="site-title">Lihan Zha</h1>
-        <p class="lead">
-          I am a PhD student at Princeton University, advised by <a href="https://irom-lab.princeton.edu/majumdar">Prof. Anirudha Majumdar</a>. I also work closely with <a href="https://robodhruv.github.io/">Prof. Dhruv Shah</a>. I am currently a research intern at <a href="https://www.physicalintelligence.company/">Physical Intelligence</a>. I am interested in building generalist robots.
+  <main class="page">
+    <header class="intro">
+      <div class="intro-copy">
+        <h1>Lihan Zha</h1>
+        <p>
+          I am a PhD student at Princeton University, advised by <a href="https://irom-lab.princeton.edu/majumdar">Prof. Anirudha Majumdar</a>. I also work closely with <a href="https://robodhruv.github.io/">Prof. Dhruv Shah</a>. I am interested in building generalist robots.
         </p>
-        <!-- <p> -->
-          <!-- Previously, I graduated from Tsinghua University, where I worked with <a href="http://people.iiis.tsinghua.edu.cn/~jychen/">Jianyu Chen</a> on humanoid robots. I was also a research intern at Stanford, advised by <a href="https://dorsa.fyi/">Dorsa Sadigh</a>. -->
-          <!-- Previously, I was a research intern at Stanford, advised by <a href="https://dorsa.fyi/">Dorsa Sadigh</a>. -->
-        <!-- </p> -->
-        <div class="contact-panel">
-          <p class="contact-line">Email: lihanzha [at] princeton [dot] edu</p>
-          <div class="link-row">
-            <!-- <a href="https://github.com/lihzha">GitHub</a> -->
-            <a href="https://x.com/LihanZha">Twitter</a>
-            <a href="https://scholar.google.com/citations?user=3UErXEwAAAAJ&hl=en">Google Scholar</a>
-            <a href="https://linkedin.com/in/lihan-zha">LinkedIn</a>
-          </div>
-        </div>
+        <p>
+          I recently interned at <a href="https://www.pi.website/">Physical Intelligence</a>, where I worked on reasoning and evaluation for robot foundation models.
+        </p>
+        <p class="email">lihanzha [at] princeton [dot] edu</p>
+        <nav class="profile-links" aria-label="Profiles">
+          <a href="https://scholar.google.com/citations?user=3UErXEwAAAAJ&hl=en">Google Scholar</a>
+          <a href="https://x.com/LihanZha">Twitter</a>
+          <a href="https://linkedin.com/in/lihan-zha">LinkedIn</a>
+        </nav>
       </div>
+      <img class="portrait" alt="Lihan Zha in front of the Golden Gate Bridge" src="/tn/images/portrait-golden-gate.jpg">
+    </header>
+
+    <section aria-labelledby="publications">
+      <div class="section-head">
+        <h2 id="publications">Publications</h2>
+        <p><span class="swatch" aria-hidden="true"></span>Selected papers are highlighted.</p>
+      </div>
+      {% for post in site.posts %}
+      {% if post.categories contains 'research' %}
+      {% include research-card.html post=post %}
+      {% endif %}
+      {% endfor %}
     </section>
-
-    <section class="content-section">
-      <div class="section-header publications-header">
-        <h2>Publications</h2>
-        <button type="button" class="publication-toggle-button" aria-controls="research-list" aria-expanded="false" data-publication-toggle>
-          Show all publications
-        </button>
-      </div>
-
-      <div class="research-list" id="research-list">
-        {% for post in site.posts %}
-        {% if post.categories contains 'research' %}
-        {% include research-card.html post=post selected=post.selected %}
-        {% endif %}
-        {% endfor %}
-      </div>
-    </section>
-
-    <!-- <section class="content-section">
-      <div class="section-header">
-        <p class="section-kicker">Recognition</p>
-        <h2>Selected Awards</h2>
-      </div>
-
-      <div class="awards-card">
-        <ul class="awards-list">
-          <li><span class="newsdate">2024</span><span class="newscontent">Outstanding Graduate in Beijing, China.</span></li>
-          <li><span class="newsdate">2023</span><span class="newscontent">National Scholarship. <i>Highest honor for undergraduates</i></span></li>
-          <li><span class="newsdate">2023</span><span class="newscontent">Jiang Nan Xiang Scholarship. <i>Highest honor for undergraduates</i></span></li>
-        </ul>
-      </div>
-    </section> -->
-
   </main>
   <script>
     (() => {
@@ -110,25 +82,6 @@
       previews.forEach((video) => observer.observe(video));
       reducedMotion.addEventListener("change", updatePlayback);
       document.addEventListener("visibilitychange", updatePlayback);
-    })();
-
-    (() => {
-      const button = document.querySelector("[data-publication-toggle]");
-      const hiddenCards = Array.from(document.querySelectorAll("[data-publication-card].is-publication-hidden"));
-
-      if (!button || hiddenCards.length === 0) {
-        if (button) button.hidden = true;
-        return;
-      }
-
-      button.addEventListener("click", () => {
-        const shouldShowAll = button.getAttribute("aria-expanded") !== "true";
-        hiddenCards.forEach((card) => {
-          card.hidden = !shouldShowAll;
-        });
-        button.setAttribute("aria-expanded", String(shouldShowAll));
-        button.textContent = shouldShowAll ? "Show selected publications" : "Show all publications";
-      });
     })();
   </script>
 </body>

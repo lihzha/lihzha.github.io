@@ -1,0 +1,16 @@
+---
+layout: post
+title: "FoveaVLA: Foveation Actions Replace the Wrist Camera in VLAs"
+href: "https://tml.stanford.edu/FoveaVLA/"
+date: 2026-10-14 12:04:21 +00:00
+image: /images/foveavla.jpg
+categories: research
+author: "Lihan Zha"
+authors: "<a href=\"https://bingaochen.github.io/\">Bingao Chen</a>, <strong>Lihan Zha</strong>, <a href=\"https://profiles.stanford.edu/c-karen-liu\">C. Karen Liu</a>&dagger;, <a href=\"https://guytevet.github.io/\">Guy Tevet</a>&dagger;"
+venue: arXiv
+arxiv: https://arxiv.org/abs/2610.20064
+website: https://tml.stanford.edu/FoveaVLA/
+code: https://github.com/Stanford-TML/FoveaVLA
+checkpoints: https://huggingface.co/collections/bingaochen/foveavla
+---
+We introduce FoveaVLA, a vision-language-action model that learns where to look: it predicts the next interaction region alongside each action chunk and crops it from full-resolution external cameras, outperforming a wrist-camera baseline without needing a wrist camera.

@@ -1,0 +1,16 @@
+---
+layout: post
+title: "RAVEN: Long-Horizon Reasoning & Navigation with a Visuo-Spatio-Temporal Memory"
+href: "https://ravenmem.github.io/"
+date: 2026-06-23 21:56:41 +00:00
+image: /images/raven.jpg
+diagram: true
+categories: research
+author: "Lihan Zha"
+authors: "<a href=\"https://yixun-hu.github.io/\">Yixun Hu</a>*, <a href=\"https://zzcnewly.github.io/\">Zhicheng Zheng</a>*, <strong>Lihan Zha</strong>, <a href=\"https://xingcw.github.io/\">Chunwei Xing</a>, <a href=\"https://www.linkedin.com/in/rajdeep1008/\">Rajdeep Singh</a>, <a href=\"https://epicrider.github.io/\">Omar Hossain</a>, <a href=\"https://antonilo.github.io/\">Antonio Loquercio</a>, <a href=\"https://robodhruv.github.io/\">Dhruv Shah</a>"
+venue: arXiv
+arxiv: https://arxiv.org/abs/2606.25206
+website: https://ravenmem.github.io/
+code: https://github.com/princeton-prism/RAVEN
+---
+We introduce RAVEN, an agentic memory system that stores visual embeddings with pose and time and grounds retrieval in a spatial map, enabling long-horizon robotic question answering and navigation without lossy image captioning.

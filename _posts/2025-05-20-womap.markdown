@@ -4,6 +4,7 @@ title:  "WoMAP: World Models For Embodied Open-Vocabulary Object Localization"
 href: https://robot-womap.github.io/
 date: 2025-05-20 22:21:59 +00:00
 image: /images/womap.png
+diagram: true
 categories: research
 author: "Lihan Zha"
 authors: "<a href=\"https://tenny-yinyijun.github.io/\">Tenny Yin*</a>, <a href=\"https://may0mei.github.io/\">Zhiting Mei</a>, <a>Tao Sun</a>, <strong>Lihan Zha</strong>, <a href=\"https://www.linkedin.com/in/zhou-emily/\">Emily Zhou</a>, <a href=\"https://www.linkedin.com/in/jeremy-bao/\">Jeremy Bao</a>, <a href=\"https://www.linkedin.com/in/miyu-yamane\">Miyu Yamane</a>, <a href=\"https://ieeexplore.ieee.org/author/37088504638\">Ola Shorinwa*</a>, <a href=\"https://irom-lab.princeton.edu/majumdar/\">Anirudha Majumdar</a>"
