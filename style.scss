@@ -49,6 +49,7 @@ a {
 
 // Links are ink with a yellow underline that fills in on hover.
 .intro-copy a,
+.news a,
 .links a {
   background: linear-gradient($yellow, $yellow) 0 100% / 100% 2px no-repeat;
   padding-bottom: 1px;
@@ -131,6 +132,39 @@ a {
   p {
     color: $soft;
     font-size: 15px;
+  }
+}
+
+.news {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: grid;
+    grid-template-columns: 84px minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  li + li {
+    margin-top: 10px;
+  }
+
+  time {
+    color: $soft;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  a {
+    font-weight: 500;
+  }
+
+  sub {
+    font-size: 0.7em;
+    line-height: 0;
   }
 }
 
